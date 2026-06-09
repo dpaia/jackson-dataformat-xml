@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-dataformat-xml-590",
   "base_commit": "a18b8cd98e94660dcac19bd2cd11f376705d7745",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.dataformat.xml.ser.JsonAppend578Test"
+    ],
     "pass_to_pass": []
   },
   "environment": {
