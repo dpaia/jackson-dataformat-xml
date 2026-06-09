@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-dataformat-xml-644",
   "base_commit": "b782f4b9559ece1b6178cbeafa8acffb0ab9d0f0",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.dataformat.xml.ser.TestSerialization"
+    ],
     "pass_to_pass": []
   },
   "environment": {
