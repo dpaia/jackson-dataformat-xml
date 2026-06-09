@@ -7,7 +7,10 @@
   "instance_id": "fasterxml__jackson-dataformat-xml-544",
   "base_commit": "6c03760102474a0e38f0f52cdaef2a88e7133598",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.dataformat.xml.misc.XmlTextTest",
+      "src:com.fasterxml.jackson.dataformat.xml.stream.XmlGeneratorTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
